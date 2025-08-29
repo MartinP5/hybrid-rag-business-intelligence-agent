@@ -1,0 +1,35 @@
+# Core Pydantic AI
+pydantic-ai>=0.1.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# LLM Providers (structured output support required)
+openai>=1.0.0  # Primary choice - excellent structured output
+anthropic>=0.7.0  # Alternative with structured output
+google-generativeai>=0.3.0  # Alternative with structured output
+
+# Database Drivers
+asyncpg>=0.28.0  # PostgreSQL + PGVector
+neo4j>=5.26.0  # Neo4j driver
+supabase>=2.0.0  # Supabase client
+
+# Graphiti Integration
+graphiti-client>=0.1.0  # Knowledge graph management
+
+# Vector Operations
+numpy>=1.24.0
+pgvector>=0.2.0  # PostgreSQL vector extension
+
+# Async HTTP
+httpx>=0.25.0
+aiofiles>=23.0.0
+
+# Development & Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+ruff>=0.1.0
+
+# Monitoring
+loguru>=0.7.0

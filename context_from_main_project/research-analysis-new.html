@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- KOMPASS TEMPLATE - FRESH REBUILD -->
+    <!-- Template: research-analysis-new.html -->
+    <!-- Version: Fresh Architecture v1.0 -->
+    <!-- Brand: Kompass Design System (Coral #FA8972, Dark Blue #1E293B) -->
+    <!-- Zero Legacy Code - Fresh Implementation -->
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Research Analysis - Kompass Intelligence</title>
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kompass-coral': '#FA8972',
+                        'kompass-dark': '#1E293B',
+                        'kompass-light': '#F8FAFC'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            /* Primary Brand Colors */
+            --coral: #FA8972;           /* Primary accent - buttons, focus, headers */
+            --dark-blue: #1E293B;       /* Backgrounds, button text */
+            --white: #FFFFFF;           /* Primary text, form backgrounds */
+
+            /* Semantic Usage */
+            --background: var(--dark-blue);
+            --text-primary: var(--white);
+            --text-accent: var(--coral);
+            --border-default: rgba(255, 255, 255, 0.2);
+            --border-focus: var(--coral);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            position: relative;
+        }
+
+        /* Navigation */
+        .nav-link {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.15s ease;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+
+        .nav-link:hover {
+            color: var(--text-accent);
+            background-color: rgba(250, 137, 114, 0.1);
+        }
+
+        /* Subtle Background Pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image:
+                linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(0deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                radial-gradient(circle at 10% 10%, rgba(250, 137, 114, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 90% 90%, rgba(250, 137, 114, 0.05) 0%, transparent 50%);
+            background-size: 80px 80px, 80px 80px, 400px 400px, 400px 400px;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        /* Form input styling */
+        .form-input {
+            flex: 1;
+            height: 48px;
+            width: 100%;
+            border-radius: 8px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            background-color: #FFFFFF;
+            padding: 16px 12px;
+            font-size: 16px;
+            color: var(--dark-blue);
+            transition: all 0.15s ease;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: var(--coral);
+            box-shadow: 0 0 0 3px rgba(250, 137, 114, 0.2);
+        }
+        .form-input::placeholder {
+            color: var(--dark-blue);
+            opacity: 0.6;
+        }
+
+        /* Form label */
+        .form-label {
+            display: block;
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--text-primary);
+            margin-bottom: 8px;
+        }
+
+        /* Upload zone */
+        .upload-zone {
+            border: 2px dashed rgba(250, 137, 114, 0.4);
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            padding: 24px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .upload-zone:hover {
+            border-color: var(--coral);
+            background-color: rgba(250, 137, 114, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .upload-icon-container {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(250, 137, 114, 0.15);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px auto;
+        }
+
+        .upload-icon {
+            font-size: 24px;
+            color: var(--coral);
+        }
+
+        .upload-title {
+            font-family: 'Inter', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .upload-subtitle {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            color: var(--text-primary);
+            opacity: 0.7;
+            margin-bottom: 16px;
+        }
+
+        .upload-button {
+            background-color: var(--coral);
+            color: var(--dark-blue);
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            letter-spacing: 0.025em;
+            font-size: 14px;
+            min-height: 36px;
+        }
+
+        .upload-button:hover {
+            opacity: 0.9;
+        }
+
+        .submit-button {
+            background-color: var(--coral);
+            color: var(--dark-blue);
+            border-radius: 8px;
+            padding: 16px;
+            font-weight: 600;
+            font-family: 'Inter', sans-serif;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            letter-spacing: 0.025em;
+            font-size: 16px;
+            width: 100%;
+        }
+
+        .submit-button:hover {
+            opacity: 0.9;
+        }
+
+        .submit-button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        /* File list styling */
+        .file-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px;
+            border-radius: 8px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-default);
+            margin-bottom: 8px;
+        }
+
+        .file-name {
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .file-size {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            margin-left: 8px;
+        }
+
+        .remove-file {
+            background-color: rgba(239, 68, 68, 0.8);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 4px 8px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+
+        .remove-file:hover {
+            background-color: rgba(239, 68, 68, 1);
+        }
+
+        /* Message styling */
+        .message {
+            padding: 12px 16px;
+            border-radius: 8px;
+            margin: 16px 0;
+            font-weight: 500;
+        }
+
+        .message.success {
+            background-color: rgba(34, 197, 94, 0.1);
+            color: #22c55e;
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+
+        .message.error {
+            background-color: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .message.progress {
+            background-color: rgba(250, 137, 114, 0.1);
+            color: var(--coral);
+            border: 1px solid rgba(250, 137, 114, 0.3);
+        }
+
+        /* Drag over state */
+        .drag-over {
+            border-color: var(--coral) !important;
+            background-color: rgba(250, 137, 114, 0.1) !important;
+            transform: translateY(-2px) !important;
+        }
+    </style>
+</head>
+<body class="min-h-screen" style="background-color: var(--dark-blue);">
+    <!-- Navigation Bar -->
+    <nav style="background-color: rgba(0, 0, 0, 0.3); border-bottom: 1px solid rgba(255, 255, 255, 0.2); padding: 12px 0;">
+        <div style="max-width: 1024px; margin: 0 auto; padding: 0 48px; display: flex; align-items: center; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 24px;">
+                <a href="/" style="color: var(--text-accent); text-decoration: none; font-weight: 600; font-size: 18px;">Main VA Dashboard</a>
+                <span style="color: rgba(255, 255, 255, 0.4);">|</span>
+                <span style="color: var(--text-primary); font-weight: 600;">Research Analysis</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <a href="/" class="nav-link">Dashboard</a>
+                <a href="/api/status" class="nav-link">API Status</a>
+                <a href="/docs" class="nav-link">Docs</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header style="background-color: var(--dark-blue); padding: 16px 24px;">
+        <div style="max-width: 1024px; margin: 0 auto; padding: 0 48px; display: flex; align-items: center; justify-content: space-between;">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <h1 style="font-family: 'Monda', sans-serif; font-size: 24px; font-weight: 700; color: var(--text-primary);">Intelligent Research Analysis</h1>
+            </div>
+        </div>
+    </header>
+
+    <div style="max-width: 1024px; margin: 0 auto; padding: 32px 24px;">
+        <!-- Status Boxes -->
+        <div class="grid grid-cols-3 gap-4 mb-8">
+            <div class="rounded-lg p-6 text-center" style="background-color: var(--coral);">
+                <div class="text-3xl font-bold" style="color: var(--dark-blue);" id="filesCount">0</div>
+                <div class="text-sm font-medium" style="color: var(--dark-blue);">Files</div>
+            </div>
+            <div class="rounded-lg p-6 text-center" style="background-color: #FFFFFF;">
+                <div class="text-3xl font-bold" style="color: var(--dark-blue);" id="totalRecords">0</div>
+                <div class="text-sm font-medium" style="color: var(--dark-blue);">Total Records</div>
+            </div>
+            <div class="rounded-lg p-6 text-center border-2" style="background-color: var(--dark-blue); border-color: var(--coral);">
+                <div class="text-3xl font-bold" style="color: var(--text-primary);" id="dataSources">0</div>
+                <div class="text-sm font-medium" style="color: var(--text-primary);">Data Sources</div>
+            </div>
+        </div>
+
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold mb-4" style="color: var(--text-primary);">Upload Research Documents</h2>
+            <p class="max-w-2xl mx-auto" style="color: var(--text-primary);">
+                Transform basic research into comprehensive business intelligence with market context,
+                segment identification, and auto-generated positioning insights.
+            </p>
+        </div>
+
+        <!-- Main Upload Form -->
+        <form id="researchUploadForm" class="rounded-lg shadow-lg p-8 mb-8" style="background-color: var(--dark-blue); border: 1px solid var(--border-default);">
+            <!-- File Upload Zone -->
+            <div class="upload-zone" id="uploadZone">
+                <div class="upload-icon-container">
+                    <span class="upload-icon">📄</span>
+                </div>
+                <div class="upload-title">Add File to Batch</div>
+                <div class="upload-subtitle">Drop research documents here or click to browse</div>
+                <button type="button" class="upload-button">Choose Files</button>
+                <input type="file" id="fileInput" name="files" multiple accept=".pdf,.doc,.docx,.txt" style="display: none;">
+            </div>
+
+            <!-- Selected Files List -->
+            <div id="fileListContainer" class="file-list" style="display: none; margin-top: 20px;">
+                <h4 class="form-label">Selected Files:</h4>
+                <div class="file-list" id="fileList"></div>
+            </div>
+
+            <!-- Client Information -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div>
+                    <label class="form-label" for="clientName">Client Name *</label>
+                    <input type="text" id="clientName" name="client_name" placeholder="e.g., ABC Asset Management" class="form-input" required>
+                </div>
+                <div>
+                    <label class="form-label" for="clientEmail">Client Email *</label>
+                    <input type="email" id="clientEmail" name="client_email" placeholder="contact@client.com" class="form-input" required>
+                </div>
+            </div>
+
+            <!-- VA Name -->
+            <div class="mb-6">
+                <label class="form-label" for="vaName">VA Name *</label>
+                <input type="text" id="vaName" name="va_name" placeholder="Sarah Chen" class="form-input" required>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" id="submitButton" class="submit-button" disabled>
+                Process 0 Files
+            </button>
+        </form>
+    </div>
+
+    <!-- Load Fresh JavaScript (will be created in next phase) -->
+    <script src="/static/js/modern-upload.js"></script>
+    <!-- Research Upload JavaScript -->
+    <script src="/static/js/research-upload.js"></script>
+</body>
+</html>

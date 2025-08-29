@@ -1,0 +1,131 @@
+Here’s the full list of questions and fields, exactly as we’ve set them up. Labels are followed by Airtable field names in parentheses. I’ve kept the prompts concise and in UK English.
+
+Section 1: Business Profile & Positioning Foundation
+
+Years in business (years_in_business): Where it supports credibility, specify tenure. Example: “20+ years advising FTSE 100 boards.”
+
+Single most important business outcome (urgency_profile): What is the most strategically significant outcome you deliver that matters most to senior decision makers?
+
+Typical client size (typical_client_size): Indicate the revenue range that represents most of your clients.
+
+Section 2: Proven Results & Evidence Assets
+
+Most impressive client result (best_client_outcome): Provide your most significant result with metrics and timeline.
+
+Client before and after transformation (most_impressive_transformation): Describe what changed as a direct result of your work.
+
+Case studies available (case_studies_available): Yes/No
+
+Case study details (case_study_details): If yes, give exact names, sector, year, results. If under NDA, use an anonymised label.
+
+Client testimonials available (client_testimonials): Yes/No
+
+Testimonial details (testimonial_details): If yes, paste exact text and allowed attribution.
+
+Industry recognition (industry_recognition): Yes/No
+
+Industry recognition details (industry_recognition_details): If yes, list award, programme, publication, year, category, with links if public.
+
+Section 3: Competitive Landscape
+
+Main direct competitors (main_direct_competitors): List primary alternatives as prospects know them. Mark any not to mention in outreach.
+
+Key advantage vs competitors (key_advantage_vs_competitors): State in one or two commercially sharp sentences why you are more attractive or effective.
+
+Market positioning gap (market_positioning_gap): Identify the unmet need you address.
+
+Competitors fail to deliver (competitors_fail_to_deliver): Give one or two professionally phrased, concrete examples of gaps clients report.
+
+Section 4: Unique Methodology
+
+Proprietary framework (proprietary_framework): Exact name and a concise 1 to 2 sentence explanation in clear, non technical language. State if it can be referenced in outreach.
+
+Intellectual property (intellectual_property): List assets with exact name, brief description, unique advantage, and links if available.
+
+Section 5: Service Delivery Track
+
+Service delivery approach (service_delivery_approach): Outline your typical engagement structure, key phases, delivery cadence, and commercial model, phrased for prospective clients.
+
+Section 6: Segment Overview & Buyers
+
+Segment name (segment_name): Specify the target market precisely. Example: “Private Equity Asset Managers.”
+
+Primary specialisation for this segment (primary_specialisation_segment): State your core expertise for this market. Focus on methodology, process, or capability.
+
+Secondary capabilities for this segment (secondary_capabilities_segment): List complementary services that extend your primary specialisation.
+
+Typical client size (typical_client_size_segment): Indicate the revenue range that represents most clients in this segment.
+
+Primary decision maker title (primary_decision_maker_title): State the single job title with final purchasing authority.
+
+Typical buying committee (typical_buying_committee): List additional key roles involved in the decision, one per line.
+
+Section 7: Network Participation & Intelligence
+
+Professional associations (professional_associations): State your involvement level.
+
+Professional association details (professional_association_details): List association name and your role, one per line.
+
+Board/advisory positions (board_advisory_positions): Indicate whether you serve on boards or advisory roles.
+
+Board/advisory details (board_advisory_details): List organisation name and your role, one per line.
+
+Industry event participation (industry_event_participation): Indicate your participation at relevant events.
+
+Event participation details (event_participation_details): List event and any recent speaking topic or panel theme, one per line.
+
+Current industry challenges (industry_challenges_current): List the main challenges, one per line.
+
+Recent company milestones (recent_company_milestones): List significant recent milestones, one per line.
+
+Key success metrics (client_key_success_metrics): List the metrics you use to measure client success, one per line.
+
+Portfolio companies (client_portfolio_companies): List notable companies in your network, one per line.
+
+Past client references (past_client_references): List past clients who can provide references, one per line.
+
+Warm introduction permission (warm_intro_permission): Select the type of warm introduction you are comfortable offering.
+
+Industry network contacts (industry_network_contacts): List notable contacts for networking opportunities, one per line.
+
+Section 8: Thought Leadership, Positioning & Market Sophistication
+
+Content creation frequency for this segment (content_creation_frequency_segment): State how often you publish and include the title of your most recent or most impactful piece.
+
+Platform authority (platform_authority): List platforms you use, one per line, with profile or page links.
+
+Primary positioning goal for this segment (primary_positioning_goal_segment): Select your main positioning objective.
+
+Biggest positioning challenge (biggest_positioning_challenge_segment): Describe the main obstacle to your positioning goals.
+
+Evaluation criteria importance (evaluation_criteria_importance): Select the top one or two criteria buyers use to select a provider.
+
+Market acceptance signals (market_acceptance_signals_segment): List credentials, recognition, or proof points expected before engagement, one per line.
+
+Peer validation sources (peer_validation_sources_segment): List individuals, organisations, or industry bodies used for validation, one per line.
+
+Section 9: Lead Magnet Strategy
+
+Lead magnet concept for this segment (lead_magnet_concept_segment): State the specific resource this audience would find valuable. If it already exists, paste a viewable link below.
+
+Lead magnet link (optional) (lead_magnet_file_upload_segment): Paste a viewable link. Set access to anyone with the link can view. Accepted formats: PDF, DOCX, PPTX. One link only.
+
+Value proposition of the resource (value_proposition_resource_segment): Describe the problem it solves or the opportunity it creates, one per line.
+
+Lead capture positioning (lead_capture_positioning_segment): Explain how you will position this resource in outreach, one per line.
+
+Section 10: Campaign Configuration
+
+Scheduling & Handoff Details (scheduling_handoff_details) — client facing: List one per line: Name, Role, Contact method, Booking link.
+
+Do-Not-Mention List (do_not_mention_list) — client facing: List names, topics, competitors, or sensitive areas to avoid, one per line.
+
+Email sequence length (email_sequence_length) — internal: Select how many emails will be included. Typical default 4 to 6.
+
+Email frequency (Days) (email_sequence_frequency_days) — internal: Select the interval between emails. Typical default every 2 to 3 days.
+
+Email pattern (email_sequence_pattern) — internal: Choose Progressive, Static, or Custom. Progressive recommended by default.
+
+Timing preference (sequence_timing_preference) — internal: Select sending windows and time zone alignment.
+
+Auto-approve threshold (auto_approve_threshold) — internal: Select the approval rule for automated sending. Suggested default: drafts require review until the account is proven.
